@@ -1,6 +1,6 @@
 # Hi, I'm Tolu
 
-I'm a Business IT student at Haaga-Helia in Helsinki (graduating December 2027), focused on **backend and cloud engineering**. I build services in **Java (Spring Boot)** and **Python (FastAPI, Django)** and run them on AWS and Linux. Most of what I know, I learned by building.
+I'm a Business IT student at Haaga-Helia in Helsinki (graduating December 2027), majoring in ICT infrastructure and cloud services with a minor focus in software development. I focus on **backend and cloud engineering**. I build services in **Java (Spring Boot)** and **Python (FastAPI, Django)** and run them on AWS and Linux. Most of what I know, I learned by building.
 
 Open to **Summer 2027 backend & cloud internships**.
 
@@ -19,7 +19,7 @@ Open to **Summer 2027 backend & cloud internships**.
 
 ### What's next
 
-An exchange semester in the Netherlands studying cybersecurity (attack and defend), a cloud certification, and more work on my own projects.
+A cloud certification, the next features in JobApp, and more of my own projects.
 
 ### Contact
 

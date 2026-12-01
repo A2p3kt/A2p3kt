@@ -14,7 +14,8 @@ Open to **Summer 2027 backend & cloud internships**.
 
 - **Backend:** Java 21, Spring Boot, Spring Security, FastAPI, Django
 - **Data:** PostgreSQL, Flyway, DynamoDB, SQL
-- **Delivery:** Docker, GitHub Actions, AWS (Lambda, API Gateway), Linux
+- **Cloud & DevOps:** AWS (Lambda, DynamoDB, EC2, S3), Oracle Cloud, Docker, GitHub Actions, Linux
+- **Automation & AI:** n8n, agentic workflows (LLM agents with tools)
 
 ### What's next
 

@@ -1,12 +1,12 @@
 # Hi, I'm Tolu
 
-I'm a Business IT student at Haaga-Helia in Helsinki, learning backend software engineering by building real systems. I work mainly in **Java (Spring Boot)** and **Python (FastAPI, Django)**, and I like starting from the data model and working up to a tested, secure deployment.
+I'm a Business IT student at Haaga-Helia in Helsinki (graduating December 2027), focused on **backend and cloud engineering**. I build services in **Java (Spring Boot)** and **Python (FastAPI, Django)** and run them on AWS and Linux. Most of what I know, I learned by building.
 
-Open to **Summer 2027 backend engineering internships** in Finland, the Netherlands or remote.
+Open to **Summer 2027 backend & cloud internships**.
 
 ### What I'm building
 
-- **[JobApp](https://github.com/A2p3kt/job-app)**: Spring Boot platform that ingests job listings every hour, ranks them 0–100 against a candidate profile, and tailors CVs with Gemini. 131 tests gate every deploy to CSC Rahti. [Try it live](https://job-app-git-backend-prog.2.rahtiapp.fi/signup)
+- **[JobApp](https://github.com/A2p3kt/job-app)** *(in progress)*: Spring Boot platform that pulls in job listings every hour, scores them against a candidate profile, and drafts tailored CVs. Deployed on CSC Rahti and still growing. [Try it live](https://job-app-git-backend-prog.2.rahtiapp.fi/signup)
 - **[Helsinki Event Aggregator](https://github.com/A2p3kt/event-aggregator)**: serverless ETL on AWS Lambda and DynamoDB, with async ingestion from three sources and a paginated API. [Live explorer](https://toluwalase.dev/events)
 - **[Secure File Submission API](https://github.com/A2p3kt/fastapi-vt-mail)**: FastAPI gateway for a client's quote form that scans every upload with VirusTotal before it reaches anyone's inbox.
 
@@ -16,9 +16,9 @@ Open to **Summer 2027 backend engineering internships** in Finland, the Netherla
 - **Data:** PostgreSQL, Flyway, DynamoDB, SQL
 - **Delivery:** Docker, GitHub Actions, AWS (Lambda, API Gateway), Linux
 
-### Currently learning
+### What's next
 
-Embedding-based matching for JobApp, and studying for AWS Cloud Practitioner.
+An exchange semester in the Netherlands studying cybersecurity (attack and defend), a cloud certification, and more work on my own projects.
 
 ### Contact
 
